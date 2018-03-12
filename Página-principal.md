@@ -54,10 +54,3 @@ Carlos Vega González - SM Scrum Master.
 App video design - Miguel Rafael
 
 App video voice - relleno
-
-
-
-
-
-
-hola
