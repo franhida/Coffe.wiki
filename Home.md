@@ -1,6 +1,5 @@
 # **COFFè**
 
-![Coffe](https://holadoctor.com/es/alimentaci%C3%B3n-saludable/cu%C3%A1ntas-tazas-de-caf%C3%A9-se-pueden-tomar-al-d%C3%ADa)
 
 ## 0. Índice de contenidos.
 * 1. Introducción.
