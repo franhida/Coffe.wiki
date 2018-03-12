@@ -40,11 +40,13 @@ La gama de colores a ido variando con el paso del tiempo, empezando con gamas de
 * https://color.adobe.com/
 * https://firebase.google.com/docs/android/
 * https://www.youtube.com/
-
+* https://inducesmile.com/android-tutorials-for-nigerian-developer/android-expandable-listview-example-tutorial/
 
 ## 5. Créditos.
 Pablo Hidalgo Matinez - CM Cloud Master.
+
 Javier Perez Cancho - DS Designer.
+
 Carlos Vega González - SM Scrum Master.
 
 ### Mención especial a los colaboradores 
