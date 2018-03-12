@@ -4,7 +4,6 @@
 * 1. Introducción.
 * 2. Sprints
 * 3. Colores
-* 4.
 
 
 ## 1. Introducción.
@@ -24,4 +23,6 @@ En el tercer sprint, la aplicación ya cobró vida y era funcional, listamos com
 
 ### Sprint final
 En esta última muestra de la aplicación se deberán ver acabados todos los puntos que los profesores han pedido con su debido vídeo y subida a Google Play.
+
+## 2.Colores
 
