@@ -9,9 +9,8 @@
 * 1. Introducción.
 * 2. Sprints
 * 3. Colores
-
-* Bibliografía
-* Créditos
+* 4. Bibliografía
+* 5. Créditos
 
 
 ## 1. Introducción.
@@ -35,17 +34,28 @@ En esta última muestra de la aplicación se deberán ver acabados todos los pun
 ## 3. Colores.
 La gama de colores a ido variando con el paso del tiempo, empezando con gamas de colores naranjas pasando a tener como color principal el granate (#760226) potenciado por colores pastel (#FCDDA5) al arrancar la aplicación.
 
-## Bibliografia.
+## 4. Bibliografia.
 * https://stackoverflow.com
 * https://material.io/
 * https://color.adobe.com/
+* https://firebase.google.com/docs/android/
+* https://www.youtube.com/
 
 
-## Créditos.
+## 5. Créditos.
 Pablo Hidalgo Matinez - CM Cloud Master.
 Javier Perez Cancho - DS Designer.
 Carlos Vega González - SM Scrum Master.
 
----- Mención especial a los colaboradores ----
+### Mención especial a los colaboradores 
+
 App video design - Miguel Rafael
-App video voice - 
+
+App video voice - relleno
+
+
+
+
+
+
+hola
