@@ -28,5 +28,9 @@ En el tercer sprint, la aplicación ya cobró vida y era funcional, listamos com
 ### Sprint final
 En esta última muestra de la aplicación se deberán ver acabados todos los puntos que los profesores han pedido con su debido vídeo y subida a Google Play.
 
-## 3.Colores
+## 3. Colores.
 La gama de colores a ido variando con el paso del tiempo, empezando con gamas de colores naranjas pasando a tener como color principal el granate (#760226) potenciado por colores pastel (#FCDDA5) al arrancar la aplicación.
+
+## Bibliografia.
+* https://stackoverflow.com
+* https://material.io/
