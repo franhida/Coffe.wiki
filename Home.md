@@ -17,6 +17,8 @@ En esta sección de nuestra wiki podemos encontrar la realización de la aplicac
 En este primer sprint, empezamos a decidir tanto las diferentes ventanas como la gama de colores, empezando con la elaboración del mockup, a partir del cual nos empezariamos a basar para crear COFFè.
 ###Sprint 2
 A la altura de la tercera semana, teniendo una gama de colores y una platilla (mockup), la idea de COFFè cobró vida, empezando por un simple login y registro funcionando con firebase.
-##Sprints 3
+##Sprint 3
 En el tercer sprint, la aplicación ya cobró vida y era funcional, listamos comunidades, una base de datos en la que se almacenan los datos, un registro y login optimizados, el splash terminado. La aplicación iba cogiendo forma muy rápido para su sprint final. 
+##Sprint final
+En esta última muestra de la aplicación se deberán ver acabados todos los puntos que los profesores han pedido con su debido vídeo y subida a Google Play.
 
