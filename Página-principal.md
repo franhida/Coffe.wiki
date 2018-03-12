@@ -1,7 +1,7 @@
 # **COFFè**
 
 <p align="center">
-  <img src="https://github.com/franhida/Coffe/blob/Javi/app/src/main/res/drawable-v21/logocoffetazatranspconheart.png">
+  <img src="https://github.com/franhida/Coffe/blob/Javi/app/src/main/res/drawable-v24/coffe.png">
 </p>
 
 
@@ -42,3 +42,10 @@ La gama de colores a ido variando con el paso del tiempo, empezando con gamas de
 
 
 ## Créditos.
+Pablo Hidalgo Matinez - CM Cloud Master.
+Javier Perez Cancho - DS Designer.
+Carlos Vega González - SM Scrum Master.
+
+---- Mención especial a los colaboradores ----
+App video design - Miguel Rafael
+App video voice - 
