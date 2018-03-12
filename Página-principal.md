@@ -1,4 +1,6 @@
 # **COFFè**
+![TazaCafe](https://github.com/franhida/Coffe/blob/Javi/app/src/main/res/drawable-v21/logocoffetazatranspconheart.png)
+***
 
 
 ## 0. Índice de contenidos.
@@ -34,3 +36,4 @@ La gama de colores a ido variando con el paso del tiempo, empezando con gamas de
 ## Bibliografia.
 * https://stackoverflow.com
 * https://material.io/
+* https://color.adobe.com/
