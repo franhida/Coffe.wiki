@@ -8,7 +8,7 @@
 
 
 ## 1. Introducción.
-COFFè es una aplicación con la que puedes ayudar y ser ayudado por otros miembros de una comunidad. Ayudará a la hora de conocer al vecindario y creará un ambiente diferente en cada comunidad. 
+COFFè es una aplicación con la que puedes ayudar y ser ayudado por otros miembros de una comunidad. Ayudará a la hora de conocer al vecindario y creará un ambiente diferente en cada comunidad. A lo largo de este documento se mostrará el desarrollo de la aplicación siendo la primera creada por este grupo de trabajo.
 
 
 ## 2. Sprints.
@@ -26,4 +26,4 @@ En el tercer sprint, la aplicación ya cobró vida y era funcional, listamos com
 En esta última muestra de la aplicación se deberán ver acabados todos los puntos que los profesores han pedido con su debido vídeo y subida a Google Play.
 
 ## 2.Colores
-
+La gama de colores a ido variando con el paso del tiempo, empezando con gamas de colores naranjas pasando a tener como color principal el granate (#760226) potenciado por colores pastel (#FCDDA5) al arrancar la aplicación.
