@@ -56,3 +56,6 @@ App video design - Miguel Rafael
 App video voice - Paloma Izard
 
 App video voice - Vanessa Ramirez
+
+## Link del video en youtube
+https://www.youtube.com/watch?v=8rJi2o2mlyM
