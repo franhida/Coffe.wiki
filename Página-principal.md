@@ -43,11 +43,11 @@ La gama de colores ha ido variando con el paso del tiempo, empezando con gamas d
 * https://inducesmile.com/android-tutorials-for-nigerian-developer/android-expandable-listview-example-tutorial/
 
 ## 5. Créditos.
-Pablo Hidalgo Matinez - CM Cloud Master.
+Pablo Hidalgo Matinez - CM (Cloud Master)
 
-Javier Perez Cancho - DS Designer.
+Javier Perez Cancho - DS (Designer)
 
-Carlos Vega González - SM Scrum Master.
+Carlos Vega González - SM (Scrum Master)
 
 ### Mención especial a los colaboradores 
 
